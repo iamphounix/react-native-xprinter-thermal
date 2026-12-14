@@ -35,13 +35,13 @@
     "ios",
     "android"
   ],
-  "repository": "https://github.com/cafrotos/react-native-xprinter-thermal",
-  "author": "cafrotos <nguyen.minhphuong3123@gmail.com> (https://github.com/cafrotos)",
+  "repository": "https://github.com/iamphounix/react-native-xprinter-thermal",
+  "author": "iamphounix <nguyen.minhphuong3123@gmail.com> (https://github.com/iamphounix)",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/cafrotos/react-native-xprinter-thermal/issues"
+    "url": "https://github.com/iamphounix/react-native-xprinter-thermal/issues"
   },
-  "homepage": "https://github.com/cafrotos/react-native-xprinter-thermal#readme",
+  "homepage": "https://github.com/iamphounix/react-native-xprinter-thermal#readme",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },
